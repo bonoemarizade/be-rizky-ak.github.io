@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "target": "BlockJumper",
   "config": "Release",
-  "timestamp": "2026-11-13T07:35:35Z",
-  "git_commit": "fddb954f2b540df9fafa1a5908e9057d6a0c1b7d",
+  "timestamp": "2026-12-22T01:34:01Z",
+  "git_commit": "1abf836361852bf83e707daf617fe26f23b7d779",
   "artifacts": {
-    "index.html": "2bf34b8fb08688d09156980c73358ec9fcbb9fc8041075a59b9006354071a830",
-    "BlockJumper.html": "2bf34b8fb08688d09156980c73358ec9fcbb9fc8041075a59b9006354071a830",
-    "BlockJumper.js": "6d13109cd52ccf64c5d23e2c8f6a6be99f875a5245f7e30cda51ffc7d30ef53b",
-    "BlockJumper.wasm": "82a093788a14462641e62269ae22a3c63f54edbbfd41362475e49deaa7d8b714",
-    "BlockJumper.data": "3199ea3e3c61a6775b507c46e8f8c2e43bb5eb3abd7a211ff16159cdc89f997b"
+    "index.html": "29960ade35ba76b27305c69e814a22ad972847ab715017dbf90954e564c786b1",
+    "BlockJumper.html": "29960ade35ba76b27305c69e814a22ad972847ab715017dbf90954e564c786b1",
+    "BlockJumper.js": "09ffcdd18b184b3e5ac84c8c427a9ad053f2fcd2a020c2281ae0777fdd01885c",
+    "BlockJumper.wasm": "6c140093aef0b222cd4643efb75f7d9fc602b2b55f4d386616cad3289bb7e8cb",
+    "BlockJumper.data": "e44358f2dae9a1b4bd711ea17f7d8de4994f958f80d288f66b222963f7302810"
   }
 }
